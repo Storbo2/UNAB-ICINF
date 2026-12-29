@@ -1,6 +1,6 @@
 # UNAB ICINF Horarios
 
-Planificador web gratuito e independiente para organizar secciones universitarias. Está pensado para GitHub Pages: sin backend, cuentas, bases de datos, claves ni analítica. La selección del estudiante queda en su navegador.
+Planificador web independiente para organizar secciones universitarias. Está pensado para GitHub Pages: sin backend, cuentas, bases de datos, claves ni analítica. La selección del estudiante queda en su navegador.
 
 ## Estado actual
 
