@@ -5,6 +5,7 @@
 - [x] Diagnóstico: repositorio, Excel de referencia y PDF 2027-1 revisados.
 - [x] Base React/TypeScript, selector, vista semanal y lógica de topes por intervalo.
 - [x] Esqueleto de despliegue GitHub Pages y esquema JSON inicial.
+- [x] Modo demo con datos sintéticos, bloques de duración variable y controles básicos de compartir/copiar.
 - [ ] Extracción reconciliada del PDF 2027-1. Una corrida exploratoria leyó siete páginas y produjo 113 actividades, 30 códigos de asignatura y 234 bloques; detectó dos NRC sin bloques y varias filas sueltas/fragmentos. Esos conteos no se han reconciliado y no se incorporaron al catálogo.
 - [ ] Generador de horarios, relaciones NRC, preferencias y múltiples propuestas.
 - [ ] Compartir URL y exportar imagen/PDF/ICS con fechas verificadas.

@@ -14,12 +14,15 @@ Requiere Node.js 22 o superior y Python 3 para el extractor.
 npm ci
 npm run dev
 npm run build
+npm test
+python -m unittest discover -s tests -p 'test_*.py'
+python scripts/validate_data.py
 ```
 
 ## Extraer programación
 
 ```sh
-python -m pip install pdfplumber
+python -m pip install -r requirements.txt
 python scripts/extract_schedules.py --input documento.pdf --semester 2027-1
 ```
 
@@ -30,6 +33,8 @@ Se crean `public/data/2027-1.json` y `public/data/2027-1.report.json`. El extrac
 Las actividades contienen NRC, código, nombre, sección, tipo, profesores, modalidad, salas, bloques, NRC ligados y vacantes. Las horas usan `HH:mm`; los días van de 1 (lunes) a 7 (domingo). Consulta `schemas/semester.schema.json`.
 
 El workflow compila y publica al hacer push a `main`. En GitHub configura **Settings → Pages → Build and deployment → Source → GitHub Actions**. Vite usa `/UNAB-ICINF-Horarios/` en Actions. La publicación no se considera verificada hasta revisar el resultado en GitHub Pages.
+
+Para probar la interfaz antes de validar datos reales, añade `?demo=1` a la URL. Esa vista usa horarios y NRC ficticios, muestra un conflicto intencional y ofrece seleccionar, quitar, limpiar y compartir el horario. No confundas el contenido de demo con información de la universidad.
 
 ## Aviso
 
