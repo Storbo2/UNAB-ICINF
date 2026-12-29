@@ -9,12 +9,12 @@ export function scheduleRange(items:Activity[]){
  if(!blocks.length)return {start:480,end:1080};
  return {start:Math.floor(Math.min(...blocks.map(b=>minutes(b.start)))/60)*60,end:Math.ceil(Math.max(...blocks.map(b=>minutes(b.end)))/60)*60};
 }
-export function exportSchedulePdf(items:Activity[],semester:string,colorFor:(activity:Activity)=>string,settings:Record<string,BlockSettings>){
+export function exportSchedulePdf(items:Activity[],semester:string,colorFor:(activity:Activity)=>string,settings:Record<string,BlockSettings>,name:string){
  const doc=new jsPDF({orientation:'landscape',format:'a4',unit:'mm'}),days=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
  const range=scheduleRange(items),clashes=conflicts(items),legendRows=Math.ceil(items.length/2),legendHeight=legendRows*4.5;
  const x=8,y=28,width=281,timeWidth=14,dayWidth=(width-timeWidth)/7,height=Math.max(80,163-legendHeight),scale=height/(range.end-range.start);
- doc.setProperties({title:`Horario ${semester}`});doc.setTextColor(30,42,58);doc.setFont('helvetica','bold');doc.setFontSize(15);
- doc.text(`VISTA SEMANAL · Mi horario · ${semester}`,x,13);
+ doc.setProperties({title:`Horario ${name} · ${semester}`});doc.setTextColor(30,42,58);doc.setFont('helvetica','bold');doc.setFontSize(15);
+ doc.text(`VISTA SEMANAL · Mi horario · ${semester}`,x,11);doc.setFontSize(10);doc.text(name,x,16);
  doc.setFont('helvetica','normal');doc.setFontSize(9);
  doc.text(clashes.length?`${clashes.length} tope(s) de horario · Bordes rojos: actividades en conflicto`:'Planificador de Ingeniería en Computación e Informática',x,20);
  doc.setFillColor(241,243,246);doc.rect(x,y-5,width,5,'F');doc.setDrawColor(165,175,186);doc.setLineWidth(.15);
@@ -43,5 +43,6 @@ export function exportSchedulePdf(items:Activity[],semester:string,colorFor:(act
  doc.setTextColor(40,52,68);doc.setFont('helvetica','normal');doc.setFontSize(7.5);
  items.forEach((a,i)=>{const legend=`NRC ${a.nrc} · ${a.courseName}${!a.blocks.length?' · Sin horario definido':''}`;const lx=x+(i%2)*142,ly=y+height+5+Math.floor(i/2)*4.5;doc.text(doc.splitTextToSize(legend,139),lx,ly)});
  if(!items.length){doc.setFontSize(13);doc.text('Sin asignaturas seleccionadas',x+timeWidth+4,y+10)}
- doc.save(`Horario ${semester}.pdf`);
+ const safeName=name.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'').trim()||'ICINF';
+ return {blob:doc.output('blob'),filename:`Horario ${safeName} ${semester}.pdf`};
 }

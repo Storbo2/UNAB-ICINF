@@ -17,3 +17,7 @@ Los ramos bloqueados abren un diálogo de prerrequisitos al pulsarlos. Los diál
 Los encabezados de años y semestres permiten contraerlos en franjas verticales, liberando ancho para las columnas abiertas. El PDF siempre contiene la malla completa, independientemente del plegado. Al compartir se solicita nombre y apellido y se genera `Avance Nombre Apellido.pdf`, con el nombre en la cabecera.
 
 El planificador descarga un PDF vectorial A4 horizontal. La cuadrícula usa líneas finas por día y cada media hora, y el rango se ajusta a las horas de las clases seleccionadas. Los bloques de colores tienen esquinas rectas; la cabecera ocupa una sola línea. Los topes se muestran mediante bordes rojos y las secciones sin horario quedan en la leyenda.
+
+Ambas exportaciones solicitan nombre y apellido y pasan a una previsualización antes de ofrecer la descarga. PDF.js renderiza localmente la primera página del mismo Blob PDF que descarga el enlace. Sus módulos se cargan bajo demanda, sin servicios externos. Se puede editar el nombre y regenerar el documento o abrirlo en otra pestaña. El nombre queda en el PDF y el archivo.
+
+Un año se pliega automáticamente al contraer sus dos semestres. Al plegarse conserva una cabecera horizontal «Año X», y al reabrirse muestra sus dos semestres. La navegación entre malla y planificador comparte estilo de enlace con flecha y selector de tema. El periodo académico del planificador aparece en el título del catálogo, por ejemplo «Asignaturas 2027-01».
