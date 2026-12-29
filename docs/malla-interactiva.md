@@ -4,4 +4,4 @@ La página `/malla/` presenta la malla curricular del PDF que entregó el usuari
 
 La interfaz permite marcar cursos aprobados, consultar el avance en créditos, destacar el semestre con cursos pendientes, abrir el detalle de un ramo, registrar notas con promedio ponderado por créditos SCT, copiar un resumen de avance, reiniciarlo y guardar las selecciones en `localStorage`. No consulta servicios externos.
 
-Los requisitos/correquisitos tienen expresiones alternativas extensas en el PDF. Los textos del detalle son resúmenes orientativos en algunos cursos, no una transcripción normativa completa. Confirmar las condiciones oficiales antes de planificar matrícula.
+Los prerrequisitos visibles se filtran para mostrar solo asignaturas incluidas en esta malla, dejando fuera códigos externos y equivalencias de otras carreras. Cuando el PDF presenta alternativas, se muestran los ramos de ICINF que forman parte de esas alternativas. No se representa aún toda la lógica de correquisitos como una regla completa. Confirmar las condiciones oficiales antes de planificar matrícula.
