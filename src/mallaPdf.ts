@@ -5,7 +5,7 @@ function rgb(hex:string):[number,number,number]{return [1,3,5].map(i=>parseInt(h
 export function exportMallaPdf(courses:PdfCourse[],numbers:Map<string,number>,requirements:Record<string,string[][]>,colors:Record<string,string>,approved:string[],grades:Record<string,string>,name:string){
  const doc=new jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
  const total=courses.reduce((s,c)=>s+c.credits,0),earned=courses.filter(c=>approved.includes(c.code)).reduce((s,c)=>s+c.credits,0);
- const graded=courses.filter(c=>Number(grades[c.code])>=1&&Number(grades[c.code])<=7);
+ const graded=courses.filter(c=>Number(grades[c.code])>=4&&Number(grades[c.code])<=7);
  const average=graded.length?(graded.reduce((s,c)=>s+Number(grades[c.code])*c.credits,0)/graded.reduce((s,c)=>s+c.credits,0)).toFixed(4):'Sin notas';
  doc.setProperties({title:`Avance ${name}`,subject:'Malla curricular y avance personal'});
  doc.setTextColor(32,45,66);doc.setFont('helvetica','bold');doc.setFontSize(14);
@@ -30,7 +30,7 @@ export function exportMallaPdf(courses:PdfCourse[],numbers:Map<string,number>,re
     const req=courses.find(course=>course.code===code)!;
     doc.setFillColor(...rgb(colors[req.area]));doc.setDrawColor(140);doc.circle(offset,y+18.2,1.6,'FD');doc.setTextColor(32,45,66);doc.setFontSize(5.7);doc.text(String(numbers.get(code)),offset,y+18.8,{align:'center'});offset+=4;
    });
-   doc.setFont('helvetica','normal');doc.setFontSize(6);doc.setTextColor(50,65,85);doc.text(`${c.credits} SCT${grades[c.code]?` · Nota ${grades[c.code]}`:''}`,x+1.5,y+22);
+   doc.setFont('helvetica','normal');doc.setFontSize(6);doc.setTextColor(50,65,85);doc.text(`${c.credits} SCT${grades[c.code]?` · Nota ${Number(grades[c.code]).toFixed(1).replace('.',',')}`:''}`,x+1.5,y+22);
    if(passed){doc.setDrawColor(165,31,50);doc.setLineWidth(.8);doc.line(x+1,y+16,x+col-1,y+5)}
   });
  }
