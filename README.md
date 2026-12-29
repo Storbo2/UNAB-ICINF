@@ -6,6 +6,10 @@ Planificador web gratuito e independiente para organizar secciones universitaria
 
 Incluye una base Vite/React/TypeScript, una vista semanal de siete días, búsqueda, selección persistida en `localStorage`, detección de topes mediante intervalos, modelo JSON y workflow de GitHub Pages. El PDF de 2027-1 tiene siete páginas y contiene registros que continúan en páginas siguientes. Por eso el catálogo se mantiene vacío hasta reconciliar el resultado del extractor; no se presentan datos académicos como validados antes de comprobarlos.
 
+## Probar la demo pública
+
+Abre [el modo demo](https://storbo2.github.io/UNAB-ICINF-Horarios/?demo=1) para probar selección, topes, bloques de distinta duración y enlaces compartidos. El modo demo usa datos ficticios. La programación real de 2027-1 aún no está cargada.
+
 ## Desarrollo local
 
 Requiere Node.js 22 o superior y Python 3 para el extractor.

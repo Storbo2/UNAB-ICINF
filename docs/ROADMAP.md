@@ -9,7 +9,8 @@
 - [ ] Extracción reconciliada del PDF 2027-1. Una corrida exploratoria leyó siete páginas y produjo 113 actividades, 30 códigos de asignatura y 234 bloques; detectó dos NRC sin bloques y varias filas sueltas/fragmentos. Esos conteos no se han reconciliado y no se incorporaron al catálogo.
 - [ ] Generador de horarios, relaciones NRC, preferencias y múltiples propuestas.
 - [ ] Compartir URL y exportar imagen/PDF/ICS con fechas verificadas.
-- [ ] Pruebas completas, accesibilidad WCAG AA, comprobación móvil y despliegue verificado.
+- [ ] Pruebas completas, accesibilidad WCAG AA y revisión móvil integral.
+- [x] Primera demo pública desplegada y verificada en GitHub Pages; usa datos ficticios.
 
 ## Criterio para publicar datos
 
