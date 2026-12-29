@@ -110,3 +110,4 @@ footer{font-size:11px}
 @supports selector(details::details-content){.course-group::details-content{block-size:0;overflow:clip;transition:block-size .22s ease,content-visibility .22s allow-discrete}.course-group[open]::details-content{block-size:auto}}
 @media(prefers-reduced-motion:reduce){.course-group::details-content{transition:none}}
 .title .catalog-help-wrap{margin:0;flex:none}.help-toggle{font-family:Arial,system-ui,sans-serif;font-size:18px}.title .catalog-help-wrap .catalog-help{right:0;left:auto;top:calc(100% + 4px);width:min(340px,80vw)}
+.malla-link{text-decoration:none;white-space:nowrap}.malla-link:hover{text-decoration:underline}
