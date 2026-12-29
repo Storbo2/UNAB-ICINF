@@ -87,3 +87,10 @@ footer{font-size:11px}
 .conflict{font-size:14px;line-height:1.5}
 .conflict-detail{margin-top:4px;font-size:13px;line-height:1.45}
 .dark .conflict-detail{color:#ffe3df}
+.course-group summary b{font-size:11px;max-width:58%;text-align:right;line-height:1.25}
+.unavailable-course{display:grid;gap:4px;padding:11px 12px;border:1px dashed #cbd4e2;border-radius:9px;background:#f6f7f9;color:#46546a}
+.unavailable-course b{font-size:13px;line-height:1.35}
+.unavailable-course span{font-size:11px;color:#708099}
+.dark .unavailable-course{background:#242529;border-color:#50535a;color:#eceef2}
+.dark .unavailable-course span{color:#b7bdc8}
+@media(max-width:450px){.course-group summary b{max-width:62%;font-size:10px}.unavailable-course b{font-size:12px}}

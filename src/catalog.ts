@@ -12,23 +12,41 @@ const curriculumRows = [
 ] as const;
 
 const normalize = (value:string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const semesterByName = new Map<string,number>(curriculumRows.map(([name,semester])=>[normalize(name),semester]));
-semesterByName.set(normalize('Gestión de Transformación Digital'),6);
-
-export function curriculumSemester(activity:Activity):number|null {
-  return activity.curriculumSemester ?? semesterByName.get(normalize(activity.courseName)) ?? null;
+const normalizedCourseName = (value:string) => normalize(value).replace('gestion de transformacion digital','gestion de la transformacion digital');
+const semesterByName = new Map<string,number>(curriculumRows.map(([name,semester])=>[normalizedCourseName(name),semester]));
+const curriculumCountBySemester = new Map<number,number>();
+const curriculumNamesBySemester = new Map<number,string[]>();
+for (const [name,semester] of curriculumRows) {
+  curriculumCountBySemester.set(semester,(curriculumCountBySemester.get(semester)??0)+1);
+  const names=curriculumNamesBySemester.get(semester)??[];
+  names.push(name);
+  curriculumNamesBySemester.set(semester,names);
 }
 
-export type CatalogGroup = {key:string;label:string;activities:Activity[]};
+export function curriculumSemester(activity:Activity):number|null {
+  return activity.curriculumSemester ?? semesterByName.get(normalizedCourseName(activity.courseName)) ?? null;
+}
+
+export type CatalogGroup = {key:string;label:string;activities:Activity[];curriculumCount?:number;offeredCount?:number;unavailableCourses?:string[]};
 export function groupCatalog(activities:Activity[],mode:'semester'|'year'):CatalogGroup[] {
   const groups = new Map<string,CatalogGroup>();
+  if (mode==='semester') for (let semester=1;semester<=8;semester++) {
+    const key=`semester-${semester}`;
+    groups.set(key,{key,label:`Semestre ${semester}`,activities:[],curriculumCount:curriculumCountBySemester.get(semester),unavailableCourses:[]});
+  }
   for (const activity of activities) {
     const semester = curriculumSemester(activity);
     const key = activity.outsideProgram ? 'outside-program' : semester === null ? 'unassigned' : mode === 'semester' ? `semester-${semester}` : `year-${Math.ceil(semester/2)}`;
     const label = activity.outsideProgram ? 'Asignaturas fuera de la carrera' : semester === null ? 'Sin semestre asignado' : mode === 'semester' ? `Semestre ${semester}` : `Año ${Math.ceil(semester/2)}`;
-    const group = groups.get(key) ?? {key,label,activities:[]};
+    const group = groups.get(key) ?? {key,label,activities:[],curriculumCount:undefined,unavailableCourses:undefined};
     group.activities.push(activity);
     groups.set(key,group);
+  }
+  if (mode==='semester') for (let semester=1;semester<=8;semester++) {
+    const group=groups.get(`semester-${semester}`)!;
+    const offered=new Set(group.activities.map(activity=>normalizedCourseName(activity.courseName)));
+    group.offeredCount=offered.size;
+    group.unavailableCourses=(curriculumNamesBySemester.get(semester)??[]).filter(name=>!offered.has(normalizedCourseName(name)));
   }
   return [...groups.values()].sort((a,b)=>{
     if (a.key==='outside-program') return 1;
