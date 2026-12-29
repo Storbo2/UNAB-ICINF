@@ -75,3 +75,15 @@
 .sharing span{font-size:11px}
 footer{font-size:11px}
 @media(max-width:650px){.group-select{align-items:flex-start;flex-direction:column}.group-select select{width:100%}.subject-card{padding:11px}.section-number{min-width:43px;min-height:38px}.section-details{font-size:13px}}
+.section-number.is-selected:hover:not(:disabled){background:#821629;border-color:#821629;color:#fff;box-shadow:0 0 0 3px #a51f3233}
+.section-number:focus-visible{outline:3px solid #315f9b;outline-offset:2px}
+.dark .section-number.is-selected:hover:not(:disabled){background:#812b36;border-color:#ed8994;color:#fff;box-shadow:0 0 0 3px #ed899444}
+.dark .section-number:focus-visible{outline-color:#9bcaff}
+.daycol .event{font-size:11px;gap:3px;padding:5px 6px}
+.daycol .event b{font-size:11px;line-height:1.2}
+.daycol .event span,.daycol .event small{font-size:10px;line-height:1.25}
+.tope-event b{font-size:10px}
+.tope-event small{font-size:8px;line-height:1.2;overflow-wrap:anywhere}
+.conflict{font-size:14px;line-height:1.5}
+.conflict-detail{margin-top:4px;font-size:13px;line-height:1.45}
+.dark .conflict-detail{color:#ffe3df}
