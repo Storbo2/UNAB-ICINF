@@ -11,3 +11,9 @@ Las reseñas descriptivas del botón de información se transcribieron de las im
 La habilitación usa `src/mallaRequirements.ts`: se exigen todos los grupos de prerrequisitos, y basta una alternativa dentro de cada grupo. Se conservaron solo códigos presentes en la carrera. Los ramos sin prerrequisitos declarados permanecen habilitados, aunque pertenezcan a semestres posteriores. Las aprobaciones históricas guardadas se conservan y pueden desmarcarse; desmarcar un prerrequisito no borra aprobaciones posteriores. Los correquisitos no se convierten en prerrequisitos de aprobación.
 
 «Compartir PDF» descarga `avance-malla-ICINF-UNAB.pdf` con el resumen y los 40 ramos en una hoja A4 horizontal, independientemente de semestres plegados, scroll o tema. jsPDF se carga al exportar. La generación se realiza localmente en el navegador.
+
+Los ramos bloqueados abren un diálogo de prerrequisitos al pulsarlos. Los diálogos de información, notas y exportación bloquean el scroll del fondo y mantienen el foco de teclado hasta cerrarse. La aprobación se representa únicamente con el tachado. El promedio se muestra con cuatro decimales en pantalla y en el PDF.
+
+Los encabezados de años y semestres permiten contraerlos en franjas verticales, liberando ancho para las columnas abiertas. El PDF siempre contiene la malla completa, independientemente del plegado. Al compartir se solicita nombre y apellido y se genera `Avance Nombre Apellido.pdf`, con el nombre en la cabecera.
+
+El planificador descarga un PDF vectorial A4 horizontal. La cuadrícula usa líneas finas por día y cada media hora, y el rango se ajusta a las horas de las clases seleccionadas. Los bloques de colores tienen esquinas rectas; la cabecera ocupa una sola línea. Los topes se muestran mediante bordes rojos y las secciones sin horario quedan en la leyenda.
