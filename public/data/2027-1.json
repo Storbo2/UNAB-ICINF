@@ -1,1 +1,3519 @@
-{"semester":"2027-1","updatedAt":"","source":"Programación académica UNAB 2027-1, Ingeniería en Computación e Informática, Antonio Varas","activities":[]}
+{
+  "semester": "2027-1",
+  "updatedAt": "2026-12-29",
+  "source": "Programación Académica - Primer Semestre 2027, Ingeniería en Computación e Informática, sede Antonio Varas (document.pdf; generado el 2026-12-28)",
+  "activities": [
+    {
+      "id": "2027-1:14643:553:TEORIA",
+      "nrc": "14643",
+      "courseCode": "CFIS310",
+      "courseName": "Física General",
+      "section": "553",
+      "activityType": "Teoría",
+      "professors": [
+        "Catalina Sofia Ruiz-Tagle Rojas",
+        "Felipe A. Arancibia Reyes"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL305"
+        },
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL402"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:14653:563:TEORIA",
+      "nrc": "14653",
+      "courseCode": "CFIS310",
+      "courseName": "Física General",
+      "section": "563",
+      "activityType": "Teoría",
+      "professors": [
+        "Victoria Paz Perez Gonzalez",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL306"
+        },
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-SAL002"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:14661:571:TEORIA",
+      "nrc": "14661",
+      "courseCode": "CFIS310",
+      "courseName": "Física General",
+      "section": "571",
+      "activityType": "Teoría",
+      "professors": [
+        "Luis Maximiliano Oliveros Acevedo",
+        "Edward M. Larroza Hernández"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-SAL005"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:14670:554:TEORIA",
+      "nrc": "14670",
+      "courseCode": "CFIS332",
+      "courseName": "Mecánica",
+      "section": "554",
+      "activityType": "Teoría",
+      "professors": [
+        "Ignacio S. Díaz Rivero"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL308"
+        },
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL308"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:15557:553:TEORIA",
+      "nrc": "15557",
+      "courseCode": "ING119",
+      "courseName": "Inglés I",
+      "section": "553",
+      "activityType": "Teoría",
+      "professors": [
+        "Ana M. Muñoz Ramírez"
+      ],
+      "modality": "Blended",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "14:00",
+          "end": "16:35",
+          "room": "A2-SAL203"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:16046:558:TEORIA",
+      "nrc": "16046",
+      "courseCode": "FMMP212",
+      "courseName": "Cálculo Integral",
+      "section": "558",
+      "activityType": "Teoría",
+      "professors": [
+        "Jorge Manuel Ibarra Huguet",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 2,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL305"
+        },
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL307"
+        },
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL301"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:16063:550:TEORIA",
+      "nrc": "16063",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir",
+        "Francois Mahatma Moraga Mellado"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:16065:552:TEORIA",
+      "nrc": "16065",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Gerardo N. Álvarez García",
+        "Por definir"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "19:30",
+          "end": "20:30",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:16070:557:TEORIA",
+      "nrc": "16070",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "557",
+      "activityType": "Teoría",
+      "professors": [
+        "Rodrigo Fernando Silva Fernandez",
+        "Por definir"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "19:30",
+          "end": "20:30",
+          "room": null
+        },
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:21235:553:TALLER",
+      "nrc": "21235",
+      "courseCode": "INSW312",
+      "courseName": "Conectividad y Soluciones Móviles",
+      "section": "553",
+      "activityType": "Taller",
+      "professors": [
+        "Francisco Alejandro Perez Barahona"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-SAL303"
+        },
+        {
+          "day": 5,
+          "start": "14:00",
+          "end": "17:30",
+          "room": "A2-SAL402"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21266:550:TALLER",
+      "nrc": "21266",
+      "courseCode": "INSW421",
+      "courseName": "Seminario de Licenciatura en Ingeniería",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Inesmar Briceño Rivero"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 6,
+          "start": "08:30",
+          "end": "09:15",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 21,
+      "curriculumSemester": 8
+    },
+    {
+      "id": "2027-1:21310:552:TALLER",
+      "nrc": "21310",
+      "courseCode": "PTEC104",
+      "courseName": "Infraestructura TI",
+      "section": "552",
+      "activityType": "Taller",
+      "professors": [
+        "Fernando Rodrigo Cornejo Cortes"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL006"
+        },
+        {
+          "day": 5,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL404"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:25164:550:TEORIA",
+      "nrc": "25164",
+      "courseCode": "EFP027",
+      "courseName": "Teoría de Gestión de Proyectos",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Hugo Antonio Osorio Zelada"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 6,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60
+    },
+    {
+      "id": "2027-1:25222:576:TEORIA",
+      "nrc": "25222",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "576",
+      "activityType": "Teoría",
+      "professors": [
+        "Rubén Bustamante Encina"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL404"
+        },
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL404"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 47,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25302:555:TEORIA",
+      "nrc": "25302",
+      "courseCode": "TDFI104",
+      "courseName": "Compliance & Accountability",
+      "section": "555",
+      "activityType": "Teoría",
+      "professors": [
+        "Jorge L. Suarez Campos"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "15:50",
+          "end": "17:30",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:27564:551:TALLER",
+      "nrc": "27564",
+      "courseCode": "TDFI103",
+      "courseName": "Base de Datos",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "14:55",
+          "end": "17:30",
+          "room": "A1-COM305"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A1-COM003"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 25,
+      "curriculumSemester": 2
+    },
+    {
+      "id": "2027-1:27570:550:TEORIA",
+      "nrc": "27570",
+      "courseCode": "FMMP112",
+      "courseName": "Cálculo Diferencial",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A1-SAL003"
+        },
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A1-SAL003"
+        },
+        {
+          "day": 4,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A1-SAL003"
+        },
+        {
+          "day": 5,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 50,
+      "curriculumSemester": 2
+    },
+    {
+      "id": "2027-1:14669:553:TEORIA",
+      "nrc": "14669",
+      "courseCode": "CFIS332",
+      "courseName": "Mecánica",
+      "section": "553",
+      "activityType": "Teoría",
+      "professors": [
+        "Victor A. Hoyos Sinchi",
+        "Mauricio A. Díaz Raby"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL405"
+        },
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL204"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:14684:568:TEORIA",
+      "nrc": "14684",
+      "courseCode": "CFIS332",
+      "courseName": "Mecánica",
+      "section": "568",
+      "activityType": "Teoría",
+      "professors": [
+        "Felipe Matias Sulantay Ibanez",
+        "Víctor M. Cea Castillo"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL308"
+        },
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL308"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:15230:551:TALLER",
+      "nrc": "15230",
+      "courseCode": "CEGRS14",
+      "courseName": "Responsabilidad Social",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Daniela Valeska Macaya Parada",
+        "Ximena Cartes Rodriguez"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "14:45",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21271:550:TALLER",
+      "nrc": "21271",
+      "courseCode": "INSW422",
+      "courseName": "Proyecto de Título",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Inesmar Briceño Rivero"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [],
+      "linkedNrcs": [],
+      "vacancies": 21,
+      "curriculumSemester": 8
+    },
+    {
+      "id": "2027-1:21309:551:TALLER",
+      "nrc": "21309",
+      "courseCode": "PTEC104",
+      "courseName": "Infraestructura TI",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Francisco Alejandro Perez Barahona"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL004"
+        },
+        {
+          "day": 5,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL305"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21330:557:TALLER",
+      "nrc": "21330",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "557",
+      "activityType": "Taller",
+      "professors": [
+        "Gerardo Rafael Morales Zambrano"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-SAL002"
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM303"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:25143:550:TALLER",
+      "nrc": "25143",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Sebastián Andrés Olavarria Madariaga"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "09:25",
+          "end": "12:55",
+          "room": "A2-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25144:551:TALLER",
+      "nrc": "25144",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Ruben Vega Valenzuela"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "09:25",
+          "end": "12:55",
+          "room": "A2-SAL304"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25251:605:TEORIA",
+      "nrc": "25251",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "605",
+      "activityType": "Teoría",
+      "professors": [
+        "Miguel Angel Cochea Tomala"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL405"
+        },
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-SAL005"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25253:607:TALLER",
+      "nrc": "25253",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "607",
+      "activityType": "Taller",
+      "professors": [
+        "Gerardo Rafael Morales Zambrano"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL302"
+        }
+      ],
+      "linkedNrcs": [
+        "25250",
+        "25222",
+        "25223",
+        "25251"
+      ],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25273:565:TALLER",
+      "nrc": "25273",
+      "courseCode": "TDFI102",
+      "courseName": "Introducción a la Programación",
+      "section": "565",
+      "activityType": "Taller",
+      "professors": [
+        "Inesmar Briceño Rivero"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM304"
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM303"
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM402"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25276:568:TALLER",
+      "nrc": "25276",
+      "courseCode": "TDFI102",
+      "courseName": "Introducción a la Programación",
+      "section": "568",
+      "activityType": "Taller",
+      "professors": [
+        "Carlos Beyzaga Medel"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM301"
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM401"
+        },
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM402"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:27573:551:TEORIA",
+      "nrc": "27573",
+      "courseCode": "FMMP112",
+      "courseName": "Cálculo Diferencial",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 4,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 5,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 50,
+      "curriculumSemester": 2
+    },
+    {
+      "id": "2027-1:14668:552:TEORIA",
+      "nrc": "14668",
+      "courseCode": "CFIS332",
+      "courseName": "Mecánica",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Matías Nicolás Castillo Pizarro"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL202"
+        },
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL205"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:15554:550:TEORIA",
+      "nrc": "15554",
+      "courseCode": "ING119",
+      "courseName": "Inglés I",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "María Alejandra Isami González"
+      ],
+      "modality": "Blended",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "11:05",
+          "room": "A2-SAL403"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:15555:551:TEORIA",
+      "nrc": "15555",
+      "courseCode": "ING119",
+      "courseName": "Inglés I",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Blended",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "15:50",
+          "end": "18:25",
+          "room": "A2-SAL305"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:16015:559:TEORIA",
+      "nrc": "16015",
+      "courseCode": "FMMP012",
+      "courseName": "Introducción a las Matemáticas",
+      "section": "559",
+      "activityType": "Teoría",
+      "professors": [
+        "Daniel Armando Serey Martinez",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A1-SAL005"
+        },
+        {
+          "day": 3,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL205"
+        },
+        {
+          "day": 3,
+          "start": "19:30",
+          "end": "21:10",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL204"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 36,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:21233:551:TALLER",
+      "nrc": "21233",
+      "courseCode": "INSW312",
+      "courseName": "Conectividad y Soluciones Móviles",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Francisco Alejandro Perez Barahona"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-SAL303"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "17:30",
+          "room": "A1-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21239:550:TALLER",
+      "nrc": "21239",
+      "courseCode": "INSW410",
+      "courseName": "Portafolio de Proyectos",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Inesmar Briceño Rivero"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [],
+      "linkedNrcs": [],
+      "vacancies": 200,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21279:551:TALLER",
+      "nrc": "21279",
+      "courseCode": "INSWP02",
+      "courseName": "Inteligencia Artificial",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "15:50",
+          "end": "18:25",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "15:50",
+          "end": "18:25",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30
+    },
+    {
+      "id": "2027-1:21307:662:TALLER",
+      "nrc": "21307",
+      "courseCode": "PTEC102",
+      "courseName": "Paradigmas de Programación",
+      "section": "662",
+      "activityType": "Taller",
+      "professors": [
+        "Jerry Jesus Peña Morales"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "19:00",
+          "end": "22:10",
+          "room": "A1-COM301"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 40,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:25149:556:TALLER",
+      "nrc": "25149",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "556",
+      "activityType": "Taller",
+      "professors": [
+        "Nicole Alejandra Castro Balladares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "12:00",
+          "room": "A1-AIE401"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25275:567:TALLER",
+      "nrc": "25275",
+      "courseCode": "TDFI102",
+      "courseName": "Introducción a la Programación",
+      "section": "567",
+      "activityType": "Taller",
+      "professors": [
+        "Miguel Angel Cochea Tomala"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM402"
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM303"
+        },
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM304"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25303:556:TEORIA",
+      "nrc": "25303",
+      "courseCode": "TDFI104",
+      "courseName": "Compliance & Accountability",
+      "section": "556",
+      "activityType": "Teoría",
+      "professors": [
+        "Marcelo Giovanni Muñoz Rojas"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "16:45",
+          "end": "18:25",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:14644:554:TEORIA",
+      "nrc": "14644",
+      "courseCode": "CFIS310",
+      "courseName": "Física General",
+      "section": "554",
+      "activityType": "Teoría",
+      "professors": [],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL408"
+        },
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-SAL002"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 36,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:14671:555:TEORIA",
+      "nrc": "14671",
+      "courseCode": "CFIS332",
+      "courseName": "Mecánica",
+      "section": "555",
+      "activityType": "Teoría",
+      "professors": [
+        "Victor A. Hoyos Sinchi",
+        "Fabián D. Caro Pérez"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL202"
+        },
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:15229:550:TALLER",
+      "nrc": "15229",
+      "courseCode": "CEGRS14",
+      "courseName": "Responsabilidad Social",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Daniela Valeska Macaya Parada"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "16:45",
+          "end": "17:30",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:15573:551:TEORIA",
+      "nrc": "15573",
+      "courseCode": "ING239",
+      "courseName": "Inglés III",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Lorena Solar Rosales"
+      ],
+      "modality": "Blended",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "11:05",
+          "room": "A2-SAL403"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:15577:655:TEORIA",
+      "nrc": "15577",
+      "courseCode": "ING239",
+      "courseName": "Inglés III",
+      "section": "655",
+      "activityType": "Teoría",
+      "professors": [
+        "Veronica Andrea Puga Schmidt"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "19:00",
+          "end": "21:25",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21232:550:TALLER",
+      "nrc": "21232",
+      "courseCode": "INSW312",
+      "courseName": "Conectividad y Soluciones Móviles",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Francisco Alejandro Perez Barahona"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A1-SAL406"
+        },
+        {
+          "day": 2,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A1-SAL406"
+        },
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL202"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 36,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21276:550:TALLER",
+      "nrc": "21276",
+      "courseCode": "INSWP01",
+      "courseName": "IBM-Ciencias de Datos",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "David Alfredo Ruete Zúñiga"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "14:00",
+          "end": "15:40",
+          "room": null
+        },
+        {
+          "day": 6,
+          "start": "19:30",
+          "end": "21:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30
+    },
+    {
+      "id": "2027-1:21301:556:TALLER",
+      "nrc": "21301",
+      "courseCode": "PTEC102",
+      "courseName": "Paradigmas de Programación",
+      "section": "556",
+      "activityType": "Taller",
+      "professors": [
+        "Ismael Moreno Flores"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM304"
+        },
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL403"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21303:558:TALLER",
+      "nrc": "21303",
+      "courseCode": "PTEC102",
+      "courseName": "Paradigmas de Programación",
+      "section": "558",
+      "activityType": "Taller",
+      "professors": [
+        "Jerry Jesus Peña Morales"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM304"
+        },
+        {
+          "day": 5,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL402"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21326:553:TALLER",
+      "nrc": "21326",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "553",
+      "activityType": "Taller",
+      "professors": [
+        "Juan C. Molina Duarte"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-COM501"
+        },
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM303"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 28,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:25223:577:TEORIA",
+      "nrc": "25223",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "577",
+      "activityType": "Teoría",
+      "professors": [
+        "Rosita Ivonne Muñoz Benitez"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-SAL003"
+        },
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-SAL003"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 48,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25271:563:TALLER",
+      "nrc": "25271",
+      "courseCode": "TDFI102",
+      "courseName": "Introducción a la Programación",
+      "section": "563",
+      "activityType": "Taller",
+      "professors": [
+        "Miguel Angel Cochea Tomala"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM402"
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM304"
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM401"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25301:554:TEORIA",
+      "nrc": "25301",
+      "courseCode": "TDFI104",
+      "courseName": "Compliance & Accountability",
+      "section": "554",
+      "activityType": "Teoría",
+      "professors": [
+        "Leidys Azucena Pernia De Briceño"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "15:50",
+          "end": "17:30",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25312:552:TALLER",
+      "nrc": "25312",
+      "courseCode": "TDFI105",
+      "courseName": "Minería de Datos",
+      "section": "552",
+      "activityType": "Taller",
+      "professors": [
+        "Alex O. Gonzalez Fuentes"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "14:00",
+          "end": "15:40",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 33,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:15572:550:TEORIA",
+      "nrc": "15572",
+      "courseCode": "ING239",
+      "courseName": "Inglés III",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Paula Lanzarotti Lanzarotti Capdeville"
+      ],
+      "modality": "Blended",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "11:15",
+          "end": "13:50",
+          "room": "A2-SAL203"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:16071:558:TEORIA",
+      "nrc": "16071",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "558",
+      "activityType": "Teoría",
+      "professors": [
+        "Ana Belén Venegas Ramos",
+        "Por definir"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "19:30",
+          "end": "20:30",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:21229:552:TEORIA",
+      "nrc": "21229",
+      "courseCode": "INSW311",
+      "courseName": "Disrupción Empresarial",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Angel Segundo Villalobos Molero"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "13:50",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 51,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21237:555:TALLER",
+      "nrc": "21237",
+      "courseCode": "INSW312",
+      "courseName": "Conectividad y Soluciones Móviles",
+      "section": "555",
+      "activityType": "Taller",
+      "professors": [
+        "Fernando Rodrigo Cornejo Cortes"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL303"
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "12:00",
+          "room": "A1-SAL006"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:25151:558:TALLER",
+      "nrc": "25151",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "558",
+      "activityType": "Taller",
+      "professors": [
+        "Cristobal Parrado Riquelme"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "09:25",
+          "end": "12:55",
+          "room": "A2-SAL307"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25166:550:TEORIA",
+      "nrc": "25166",
+      "courseCode": "EFP035",
+      "courseName": "Liderando Equipos Integradores",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Maria Jesus Cespedes Stuven"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 6,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 61
+    },
+    {
+      "id": "2027-1:25167:550:TEORIA",
+      "nrc": "25167",
+      "courseCode": "EFP036",
+      "courseName": "Evaluación de Proyectos",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Lorena Andrea Paredes Buzeta"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 6,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60
+    },
+    {
+      "id": "2027-1:25224:578:TALLER",
+      "nrc": "25224",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "578",
+      "activityType": "Taller",
+      "professors": [
+        "Ismael Moreno Flores"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL408"
+        }
+      ],
+      "linkedNrcs": [
+        "25250",
+        "25222",
+        "25223",
+        "25251"
+      ],
+      "vacancies": 31,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25252:606:TALLER",
+      "nrc": "25252",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "606",
+      "activityType": "Taller",
+      "professors": [
+        "Alvaro Alberto Sanchez Colmenares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL301"
+        }
+      ],
+      "linkedNrcs": [
+        "25250",
+        "25222",
+        "25223",
+        "25251"
+      ],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25254:608:TALLER",
+      "nrc": "25254",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "608",
+      "activityType": "Taller",
+      "professors": [
+        "Angel Segundo Villalobos Molero"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL304"
+        }
+      ],
+      "linkedNrcs": [
+        "25250",
+        "25222",
+        "25223",
+        "25251"
+      ],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25274:566:TALLER",
+      "nrc": "25274",
+      "courseCode": "TDFI102",
+      "courseName": "Introducción a la Programación",
+      "section": "566",
+      "activityType": "Taller",
+      "professors": [
+        "Ismael Moreno Flores"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM401"
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM304"
+        },
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM301"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25311:551:TALLER",
+      "nrc": "25311",
+      "courseCode": "TDFI105",
+      "courseName": "Minería de Datos",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Claudia Eliana Perez Miranda"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "14:00",
+          "end": "15:40",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "14:00",
+          "end": "15:40",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:25313:553:TALLER",
+      "nrc": "25313",
+      "courseCode": "TDFI105",
+      "courseName": "Minería de Datos",
+      "section": "553",
+      "activityType": "Taller",
+      "professors": [
+        "Alex O. Gonzalez Fuentes"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 33,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:27590:551:TEORIA",
+      "nrc": "27590",
+      "courseCode": "CFIS328",
+      "courseName": "Física Experimental",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL307"
+        },
+        {
+          "day": 5,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL307"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 50,
+      "curriculumSemester": 2
+    },
+    {
+      "id": "2027-1:15231:552:TALLER",
+      "nrc": "15231",
+      "courseCode": "CEGRS14",
+      "courseName": "Responsabilidad Social",
+      "section": "552",
+      "activityType": "Taller",
+      "professors": [
+        "Daniela Valeska Macaya Parada"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "14:55",
+          "end": "15:40",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:15574:552:TEORIA",
+      "nrc": "15574",
+      "courseCode": "ING239",
+      "courseName": "Inglés III",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Luis R. Cornejo Meza"
+      ],
+      "modality": "Blended",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "11:05",
+          "room": "A1-SAL301"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:16044:556:TEORIA",
+      "nrc": "16044",
+      "courseCode": "FMMP212",
+      "courseName": "Cálculo Integral",
+      "section": "556",
+      "activityType": "Teoría",
+      "professors": [
+        "Alejandro Jeldes Cruzat",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 2,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL306"
+        },
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL309"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:16072:559:TEORIA",
+      "nrc": "16072",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "559",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "19:30",
+          "end": "21:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:21230:553:TEORIA",
+      "nrc": "21230",
+      "courseCode": "INSW311",
+      "courseName": "Disrupción Empresarial",
+      "section": "553",
+      "activityType": "Teoría",
+      "professors": [
+        "Juan C. Molina Duarte"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL502"
+        },
+        {
+          "day": 4,
+          "start": "15:50",
+          "end": "19:20",
+          "room": "A2-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21234:552:TALLER",
+      "nrc": "21234",
+      "courseCode": "INSW312",
+      "courseName": "Conectividad y Soluciones Móviles",
+      "section": "552",
+      "activityType": "Taller",
+      "professors": [
+        "Fernando Rodrigo Cornejo Cortes"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL305"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "17:30",
+          "room": "A1-SAL303"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21277:551:TALLER",
+      "nrc": "21277",
+      "courseCode": "INSWP01",
+      "courseName": "IBM-Ciencias de Datos",
+      "section": "551",
+      "activityType": "Taller",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "14:00",
+          "end": "15:40",
+          "room": null
+        },
+        {
+          "day": 6,
+          "start": "19:30",
+          "end": "21:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30
+    },
+    {
+      "id": "2027-1:21302:557:TALLER",
+      "nrc": "21302",
+      "courseCode": "PTEC102",
+      "courseName": "Paradigmas de Programación",
+      "section": "557",
+      "activityType": "Taller",
+      "professors": [
+        "Alvaro Alberto Sanchez Colmenares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM303"
+        },
+        {
+          "day": 5,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A2-SAL408"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21304:559:TALLER",
+      "nrc": "21304",
+      "courseCode": "PTEC102",
+      "courseName": "Paradigmas de Programación",
+      "section": "559",
+      "activityType": "Taller",
+      "professors": [
+        "Alvaro Alberto Sanchez Colmenares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL002"
+        },
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM303"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21324:551:TEORIA",
+      "nrc": "21324",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Miguel Angel Cochea Tomala"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM301"
+        }
+      ],
+      "linkedNrcs": [
+        "21326",
+        "21328",
+        "21330",
+        "21329",
+        "21327"
+      ],
+      "vacancies": 46,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21325:552:TEORIA",
+      "nrc": "21325",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Alvaro Alberto Sanchez Colmenares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM305"
+        }
+      ],
+      "linkedNrcs": [
+        "21326",
+        "21328",
+        "21330",
+        "21329",
+        "21327"
+      ],
+      "vacancies": 45,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21327:554:TALLER",
+      "nrc": "21327",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "554",
+      "activityType": "Taller",
+      "professors": [
+        "Rocio Contreras Aguila"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM304"
+        },
+        {
+          "day": 5,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM003"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21328:555:TALLER",
+      "nrc": "21328",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "555",
+      "activityType": "Taller",
+      "professors": [
+        "Juan C. Molina Duarte"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:25146:553:TALLER",
+      "nrc": "25146",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "553",
+      "activityType": "Taller",
+      "professors": [
+        "Nicole Alejandra Castro Balladares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "12:00",
+          "room": "A1-AIE401"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:27584:552:TEORIA",
+      "nrc": "27584",
+      "courseCode": "FMMP112",
+      "courseName": "Cálculo Diferencial",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL304"
+        },
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL304"
+        },
+        {
+          "day": 4,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL304"
+        },
+        {
+          "day": 5,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 50,
+      "curriculumSemester": 2
+    },
+    {
+      "id": "2027-1:27587:550:TEORIA",
+      "nrc": "27587",
+      "courseCode": "CFIS328",
+      "courseName": "Física Experimental",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL302"
+        },
+        {
+          "day": 5,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 50,
+      "curriculumSemester": 2
+    },
+    {
+      "id": "2027-1:15232:553:TALLER",
+      "nrc": "15232",
+      "courseCode": "CEGRS14",
+      "courseName": "Responsabilidad Social",
+      "section": "553",
+      "activityType": "Taller",
+      "professors": [
+        "Daniela Valeska Macaya Parada"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "15:50",
+          "end": "16:35",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:16043:555:TEORIA",
+      "nrc": "16043",
+      "courseCode": "FMMP212",
+      "courseName": "Cálculo Integral",
+      "section": "555",
+      "activityType": "Teoría",
+      "professors": [
+        "Victor Aleksandar Mijailovic Nikolic",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL306"
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL202"
+        },
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL204"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:16124:201:TEORIA",
+      "nrc": "16124",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "201",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:21236:554:TALLER",
+      "nrc": "21236",
+      "courseCode": "INSW312",
+      "courseName": "Conectividad y Soluciones Móviles",
+      "section": "554",
+      "activityType": "Taller",
+      "professors": [
+        "Fernando Rodrigo Cornejo Cortes"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A2-SAL403"
+        },
+        {
+          "day": 5,
+          "start": "14:00",
+          "end": "17:30",
+          "room": "A1-SAL002"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 36,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21329:556:TALLER",
+      "nrc": "21329",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "556",
+      "activityType": "Taller",
+      "professors": [
+        "Yarima Carolina Vela Vela"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM302"
+        },
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-COM401"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:25147:554:TALLER",
+      "nrc": "25147",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "554",
+      "activityType": "Taller",
+      "professors": [
+        "Claudia Gwynn Moya"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "09:25",
+          "end": "12:55",
+          "room": "A1-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25226:580:TALLER",
+      "nrc": "25226",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "580",
+      "activityType": "Taller",
+      "professors": [
+        "Miguel Angel Cochea Tomala"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A1-SAL003"
+        }
+      ],
+      "linkedNrcs": [
+        "25250",
+        "25222",
+        "25223",
+        "25251"
+      ],
+      "vacancies": 33,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25315:555:TALLER",
+      "nrc": "25315",
+      "courseCode": "TDFI105",
+      "courseName": "Minería de Datos",
+      "section": "555",
+      "activityType": "Taller",
+      "professors": [
+        "Claudia Eliana Perez Miranda"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 31,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:16013:557:TEORIA",
+      "nrc": "16013",
+      "courseCode": "FMMP012",
+      "courseName": "Introducción a las Matemáticas",
+      "section": "557",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir",
+        "Vanessa Andrea Moris Cavieres"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL307"
+        },
+        {
+          "day": 3,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL304"
+        },
+        {
+          "day": 3,
+          "start": "19:30",
+          "end": "20:30",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "15:50",
+          "end": "17:30",
+          "room": "A2-SAL307"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 36,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:16014:558:TEORIA",
+      "nrc": "16014",
+      "courseCode": "FMMP012",
+      "courseName": "Introducción a las Matemáticas",
+      "section": "558",
+      "activityType": "Teoría",
+      "professors": [
+        "Vanessa Andrea Moris Cavieres",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL306"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL309"
+        },
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL205"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:16018:562:TEORIA",
+      "nrc": "16018",
+      "courseCode": "FMMP012",
+      "courseName": "Introducción a las Matemáticas",
+      "section": "562",
+      "activityType": "Teoría",
+      "professors": [
+        "Ximena A. Vargas Vargas",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL204"
+        },
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL309"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:16045:557:TEORIA",
+      "nrc": "16045",
+      "courseCode": "FMMP212",
+      "courseName": "Cálculo Integral",
+      "section": "557",
+      "activityType": "Teoría",
+      "professors": [
+        "Maria Victoria Leon Sanchez",
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL307"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A1-SAL001"
+        },
+        {
+          "day": 4,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL301"
+        },
+        {
+          "day": 4,
+          "start": "17:40",
+          "end": "19:20",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:16064:551:TEORIA",
+      "nrc": "16064",
+      "courseCode": "FMSP316",
+      "courseName": "Métodos Cuantitativos",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir",
+        "Patricio Andrés Ramírez González"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "19:30",
+          "end": "20:30",
+          "room": null
+        },
+        {
+          "day": 2,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        },
+        {
+          "day": 4,
+          "start": "10:20",
+          "end": "12:00",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 4
+    },
+    {
+      "id": "2027-1:21227:550:TEORIA",
+      "nrc": "21227",
+      "courseCode": "INSW311",
+      "courseName": "Disrupción Empresarial",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Jerry Jesus Peña Morales"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "15:50",
+          "end": "19:20",
+          "room": "A1-SAL001"
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL309"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21228:551:TEORIA",
+      "nrc": "21228",
+      "courseCode": "INSW311",
+      "courseName": "Disrupción Empresarial",
+      "section": "551",
+      "activityType": "Teoría",
+      "professors": [
+        "Juan C. Molina Duarte"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "12:10",
+          "end": "15:40",
+          "room": "A1-SAL006"
+        },
+        {
+          "day": 5,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL005"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 32,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21278:550:TALLER",
+      "nrc": "21278",
+      "courseCode": "INSWP02",
+      "courseName": "Inteligencia Artificial",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "15:50",
+          "end": "18:25",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "15:50",
+          "end": "18:25",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30
+    },
+    {
+      "id": "2027-1:21305:560:TALLER",
+      "nrc": "21305",
+      "courseCode": "PTEC102",
+      "courseName": "Paradigmas de Programación",
+      "section": "560",
+      "activityType": "Taller",
+      "professors": [
+        "Jerry Jesus Peña Morales"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM003"
+        },
+        {
+          "day": 4,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-COM302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:21308:550:TALLER",
+      "nrc": "21308",
+      "courseCode": "PTEC104",
+      "courseName": "Infraestructura TI",
+      "section": "550",
+      "activityType": "Taller",
+      "professors": [
+        "Fernando Rodrigo Cornejo Cortes"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL003"
+        },
+        {
+          "day": 3,
+          "start": "10:20",
+          "end": "12:00",
+          "room": "A1-SAL301"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 24,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21311:553:TALLER",
+      "nrc": "21311",
+      "courseCode": "PTEC104",
+      "courseName": "Infraestructura TI",
+      "section": "553",
+      "activityType": "Taller",
+      "professors": [
+        "Francisco Alejandro Perez Barahona"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL203"
+        },
+        {
+          "day": 3,
+          "start": "17:40",
+          "end": "19:20",
+          "room": "A2-SAL203"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 31,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:21323:550:TEORIA",
+      "nrc": "21323",
+      "courseCode": "PTEC106",
+      "courseName": "Ingeniería de Software II",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Alvaro Alberto Sanchez Colmenares"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM305"
+        }
+      ],
+      "linkedNrcs": [
+        "21326",
+        "21328",
+        "21330",
+        "21329",
+        "21327"
+      ],
+      "vacancies": 45,
+      "curriculumSemester": 7
+    },
+    {
+      "id": "2027-1:25145:552:TALLER",
+      "nrc": "25145",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "552",
+      "activityType": "Taller",
+      "professors": [
+        "Mariana Frauenberg Vaccaro"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 4,
+          "start": "08:30",
+          "end": "12:00",
+          "room": "A1-SAL405"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25148:555:TALLER",
+      "nrc": "25148",
+      "courseCode": "ACAD102",
+      "courseName": "Taller de Innovación y Emprendimiento II",
+      "section": "555",
+      "activityType": "Taller",
+      "professors": [
+        "Mariana Frauenberg Vaccaro"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "10:20",
+          "end": "13:50",
+          "room": "A1-SAL003"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 30,
+      "curriculumSemester": 3
+    },
+    {
+      "id": "2027-1:25165:550:TEORIA",
+      "nrc": "25165",
+      "courseCode": "EFP028",
+      "courseName": "Análisis de IMP y SOST",
+      "section": "550",
+      "activityType": "Teoría",
+      "professors": [
+        "Lorena Del Pilar Muñoz Del Campo"
+      ],
+      "modality": "E-Learning",
+      "room": null,
+      "blocks": [
+        {
+          "day": 6,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 60
+    },
+    {
+      "id": "2027-1:25225:579:TALLER",
+      "nrc": "25225",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "579",
+      "activityType": "Taller",
+      "professors": [
+        "Angel Segundo Villalobos Molero"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 5,
+          "start": "14:00",
+          "end": "15:40",
+          "room": "A2-SAL304"
+        }
+      ],
+      "linkedNrcs": [
+        "25250",
+        "25222",
+        "25223",
+        "25251"
+      ],
+      "vacancies": 31,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25250:604:TEORIA",
+      "nrc": "25250",
+      "courseCode": "TDFI101",
+      "courseName": "Introducción a la Ingeniería",
+      "section": "604",
+      "activityType": "Teoría",
+      "professors": [
+        "Rosita Ivonne Muñoz Benitez"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "12:10",
+          "end": "13:50",
+          "room": "A1-SAL402"
+        },
+        {
+          "day": 2,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A2-SAL302"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 45,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25272:564:TALLER",
+      "nrc": "25272",
+      "courseCode": "TDFI102",
+      "courseName": "Introducción a la Programación",
+      "section": "564",
+      "activityType": "Taller",
+      "professors": [
+        "Carlos Beyzaga Medel"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM305"
+        },
+        {
+          "day": 3,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM301"
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": "A1-COM305"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 36,
+      "curriculumSemester": 1
+    },
+    {
+      "id": "2027-1:25314:554:TALLER",
+      "nrc": "25314",
+      "courseCode": "TDFI105",
+      "courseName": "Minería de Datos",
+      "section": "554",
+      "activityType": "Taller",
+      "professors": [
+        "Francisca Novoa Winder"
+      ],
+      "modality": "Virtual",
+      "room": null,
+      "blocks": [
+        {
+          "day": 1,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        },
+        {
+          "day": 5,
+          "start": "08:30",
+          "end": "10:10",
+          "room": null
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 33,
+      "curriculumSemester": 5
+    },
+    {
+      "id": "2027-1:27591:552:TEORIA",
+      "nrc": "27591",
+      "courseCode": "CFIS328",
+      "courseName": "Física Experimental",
+      "section": "552",
+      "activityType": "Teoría",
+      "professors": [
+        "Por definir"
+      ],
+      "modality": "Presencial",
+      "room": null,
+      "blocks": [
+        {
+          "day": 3,
+          "start": "17:50",
+          "end": "19:20",
+          "room": "A2-SAL306"
+        },
+        {
+          "day": 5,
+          "start": "17:50",
+          "end": "19:20",
+          "room": "A2-SAL306"
+        }
+      ],
+      "linkedNrcs": [],
+      "vacancies": 35,
+      "curriculumSemester": 2
+    }
+  ]
+}

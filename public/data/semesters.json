@@ -1,1 +1,10 @@
-{"semesters":[{"id":"2027-1","label":"Primer semestre 2027","status":"pendiente_validacion","file":"2027-1.json"}]}
+{
+  "semesters": [
+    {
+      "id": "2027-1",
+      "label": "Primer semestre 2027",
+      "status": "cargado_desde_pdf",
+      "file": "2027-1.json"
+    }
+  ]
+}

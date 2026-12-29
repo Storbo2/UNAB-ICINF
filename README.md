@@ -4,11 +4,11 @@ Planificador web gratuito e independiente para organizar secciones universitaria
 
 ## Estado actual
 
-Incluye una base Vite/React/TypeScript, una vista semanal de siete días, búsqueda, selección persistida en `localStorage`, detección de topes mediante intervalos, modelo JSON y workflow de GitHub Pages. El PDF de 2027-1 tiene siete páginas y contiene registros que continúan en páginas siguientes. Por eso el catálogo se mantiene vacío hasta reconciliar el resultado del extractor; no se presentan datos académicos como validados antes de comprobarlos.
+Incluye una base Vite/React/TypeScript, una vista semanal de siete días, búsqueda, selección persistida en `localStorage`, detección de topes mediante intervalos, modelo JSON y workflow de GitHub Pages. El catálogo 2027-1 está cargado desde el PDF de programación académica: 113 NRC, 30 códigos de asignatura y 237 bloques horarios. Dos secciones aparecen sin bloques en la fuente y se muestran como “Sin horario definido”. Se asignó el semestre de malla a 105 secciones por código/asignatura; seis asignaturas no tienen correspondencia nominal directa con la malla y quedan sin semestre asignado. Confirma horarios, salas y vacantes con los canales oficiales antes de inscribir.
 
 ## Probar la demo pública
 
-Abre [el modo demo](https://storbo2.github.io/UNAB-ICINF-Horarios/?demo=1) para probar selección, topes, bloques de distinta duración, secciones sin horario, enlaces compartidos y los temas claro/oscuro. El modo demo usa datos ficticios. La programación real de 2027-1 aún no está cargada.
+Abre [el modo demo](https://storbo2.github.io/UNAB-ICINF-Horarios/?demo=1) para probar selección, topes, bloques de distinta duración, secciones sin horario, enlaces compartidos y los temas claro/oscuro. El modo demo usa datos ficticios. La programación real de 2027-1 se carga al abrir el sitio principal; el modo demo usa NRC y horarios ficticios.
 
 ## Desarrollo local
 
@@ -30,7 +30,7 @@ python -m pip install -r requirements.txt
 python scripts/extract_schedules.py --input documento.pdf --semester 2027-1
 ```
 
-Se crean `public/data/2027-1.json` y `public/data/2027-1.report.json`. El extractor tabular actual es experimental: en una primera corrida sobre el PDF 2027-1 encontró siete páginas, 113 actividades, 30 códigos y 234 bloques, pero también detectó filas sueltas y dos NRC sin bloques. Esos resultados no se incluyeron en el catálogo. Antes de usarlo para otro semestre, hay que reforzar la reconstrucción por coordenadas y reconciliar cada registro contra el documento.
+Se crean `public/data/2027-1.json` y `public/data/2027-1.report.json`. El extractor tabular sigue siendo experimental y requiere una revisión de resultados al ejecutarlo de nuevo. El catálogo actual fue revisado contra el PDF de 2027-1; conserva las secciones sin horario y no completa sus bloques por inferencia. Antes de reutilizar el extractor para otro semestre, hay que reconciliar cada registro contra su documento fuente.
 
 ## Modelo y despliegue
 
