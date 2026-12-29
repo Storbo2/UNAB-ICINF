@@ -36,5 +36,5 @@ export function exportMallaPdf(courses:PdfCourse[],numbers:Map<string,number>,re
  }
  doc.setFontSize(7);doc.setTextColor(85);doc.text('Comunidad ICINF · Avance guardado en este dispositivo',8,205);
  const safeName=name.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'').trim()||'ICINF';
- doc.save(`Avance ${safeName}.pdf`);
+ return {blob:doc.output('blob'),filename:`Avance ${safeName}.pdf`};
 }
