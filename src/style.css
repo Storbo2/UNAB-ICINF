@@ -74,4 +74,4 @@
 .sharing button{font-size:12px}
 .sharing span{font-size:11px}
 footer{font-size:11px}
-@media(max-width:650px){.group-select{align-items:flex-start;flex-direction:column}.group-select select{width:100%}.subject-card{padding:11px}.section-number{min-width:43px;min-height:38px}.section-details{font-size:13px}}\n
+@media(max-width:650px){.group-select{align-items:flex-start;flex-direction:column}.group-select select{width:100%}.subject-card{padding:11px}.section-number{min-width:43px;min-height:38px}.section-details{font-size:13px}}
