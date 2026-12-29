@@ -8,7 +8,7 @@ Incluye una base Vite/React/TypeScript, una vista semanal de siete días, búsqu
 
 ## Probar la demo pública
 
-Abre [el modo demo](https://storbo2.github.io/UNAB-ICINF-Horarios/?demo=1) para probar selección, topes, bloques de distinta duración y enlaces compartidos. El modo demo usa datos ficticios. La programación real de 2027-1 aún no está cargada.
+Abre [el modo demo](https://storbo2.github.io/UNAB-ICINF-Horarios/?demo=1) para probar selección, topes, bloques de distinta duración, secciones sin horario, enlaces compartidos y los temas claro/oscuro. El modo demo usa datos ficticios. La programación real de 2027-1 aún no está cargada.
 
 ## Desarrollo local
 
