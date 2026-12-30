@@ -4,6 +4,7 @@ import './malla.css';
 import Modal from './Modal';
 import PdfExportDialog from './PdfExportDialog';
 import {careerPrerequisites,prerequisitesMet} from './mallaRequirements';
+import {normalizeGrades,weightedGradeAverage} from './grades';
 
 type Course={code:string;name:string;semester:number;credits:number;area:string};
 const formatGrade=(grade:string)=>Number(grade).toFixed(1).replace('.',',');
@@ -70,7 +71,7 @@ const areaColors:Record<string,string>={'Ciencias Básicas':'#c6d58d','Transform
 export default function Malla(){
  const [dark,setDark]=useState(()=>localStorage.getItem('horario-tema')==='dark');
  const [passed,setPassed]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem('icinf-malla-aprobados')||'[]')}catch{return []}});
- const [grades,setGrades]=useState<Record<string,string>>(()=>{try{return JSON.parse(localStorage.getItem('icinf-malla-notas')||'{}')}catch{return {}}});
+ const [grades,setGrades]=useState<Record<string,string>>(()=>{try{return normalizeGrades(JSON.parse(localStorage.getItem('icinf-malla-notas')||'{}'))}catch{return {}}});
  const [gradeDraft,setGradeDraft]=useState('');
  const [expanded,setExpanded]=useState<number[]>([1,2,3,4,5,6,7,8]);const [detail,setDetail]=useState<Course|null>(null),[modalMode,setModalMode]=useState<'info'|'grade'|'requirements'>('info'),[helpOpen,setHelpOpen]=useState(false);const helpRef=useRef<HTMLDivElement>(null);
  const [collapsedYears,setCollapsedYears]=useState<number[]>([]),[exportOpen,setExportOpen]=useState(false);
@@ -79,7 +80,7 @@ export default function Malla(){
  useEffect(()=>{const grid=gridRef.current;if(!grid)return;const measure=()=>{setScrollWidth(grid.scrollWidth);setHasOverflow(grid.scrollWidth>grid.clientWidth+1)};const observer=new ResizeObserver(measure);observer.observe(grid);measure();return()=>observer.disconnect()},[expanded,collapsedYears]);
  useEffect(()=>{localStorage.setItem('icinf-malla-aprobados',JSON.stringify(passed))},[passed]);useEffect(()=>{localStorage.setItem('icinf-malla-notas',JSON.stringify(grades))},[grades]);useEffect(()=>{localStorage.setItem('horario-tema',dark?'dark':'light')},[dark]);useEffect(()=>{const close=(e:PointerEvent)=>{if(helpOpen&&!helpRef.current?.contains(e.target as Node))setHelpOpen(false)};document.addEventListener('pointerdown',close);return()=>document.removeEventListener('pointerdown',close)},[helpOpen]);useEffect(()=>{document.title='Malla Interactiva ICINF · UNAB';const link=document.querySelector<HTMLLinkElement>('link[rel="icon"]');if(link)link.href=`${import.meta.env.BASE_URL}malla-favicon.svg`},[]);
  const creditsTotal=courses.reduce((s,c)=>s+c.credits,0),creditsPassed=courses.filter(c=>passed.includes(c.code)).reduce((s,c)=>s+c.credits,0),pct=Math.round(creditsPassed/creditsTotal*100);
- const gradedCourses=courses.filter(c=>Number(grades[c.code])>=4&&Number(grades[c.code])<=7),gradeAverage=gradedCourses.length?gradedCourses.reduce((sum,c)=>sum+Number(grades[c.code])*c.credits,0)/gradedCourses.reduce((sum,c)=>sum+c.credits,0):0;
+ const gradeAverage=weightedGradeAverage(courses,grades);
  const nextSemester=useMemo(()=>{for(let sem=1;sem<=8;sem++){const group=courses.filter(c=>c.semester===sem);if(group.some(c=>!passed.includes(c.code)))return sem}return null},[passed]);
  const toggle=(code:string)=>setPassed(p=>p.includes(code)?p.filter(c=>c!==code):prerequisitesMet(careerPrerequisites[code]||[],p)?[...p,code]:p);
  const closeDetail=()=>{if(detail&&modalMode==='grade'){const value=parseGrade(gradeDraft),hasGrade=Boolean(gradeDraft.trim())&&value>=4&&value<=7;setGrades(current=>{const next={...current};if(!gradeDraft.trim())delete next[detail.code];else if(hasGrade)next[detail.code]=value.toFixed(1);return next});if(hasGrade)setPassed(current=>current.includes(detail.code)?current:[...current,detail.code])}setDetail(null)};
@@ -88,7 +89,7 @@ export default function Malla(){
  const toggleYear=(year:number)=>{if(yearIsCollapsed(year)){setCollapsedYears(current=>current.filter(y=>y!==year));setExpanded(current=>[...new Set([...current,year*2-1,year*2])])}else setCollapsedYears(current=>[...current,year])};
  return <main className={`app malla-app${dark?' dark':''}`}><header className="site-header"><div className="brand"><a className="logo-link" href="https://www.instagram.com/computines.unab?knvt=MXNrZHR5aXY4cDRydQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram del Centro de Estudiantes Computines UNAB"><img className="ce-logo" src={`${import.meta.env.BASE_URL}centro-estudiantil-logo.png`} alt=""/></a><div><small>UNIVERSIDAD ANDRÉS BELLO · CENTRO DE ESTUDIANTES</small><h1>Malla interactiva Ingeniería en Computación e Informática</h1></div></div><div className="site-nav"><a href={import.meta.env.BASE_URL}>← Planificador</a><button className="theme-toggle" aria-label={dark?'Cambiar a modo claro':'Cambiar a modo oscuro'} onClick={()=>setDark(v=>!v)}>{dark?<Moon size={17}/>:<Sun size={17}/>}<span>{dark?'Oscuro':'Claro'}</span></button></div></header>
  <section className="malla-intro"><div className="malla-top-actions"><div className="malla-help" ref={helpRef}><button className="help-toggle" aria-label="Información de la malla" aria-expanded={helpOpen} onClick={()=>setHelpOpen(v=>!v)}>?</button>{helpOpen&&<div className="malla-help-pop">Datos transcritos de la malla UNAB adjunta (catálogo 202010). Los requisitos visibles solo incluyen ramos de ICINF. Tus cambios se guardan en este dispositivo.</div>}</div><button className="subtle" onClick={()=>setExportOpen(true)} title="Previsualizar y descargar PDF del avance y la malla"><Share2 size={15}/> Compartir PDF</button><button className="subtle" onClick={()=>{if(window.confirm('¿Borrar todas las asignaturas y notas guardadas?')){setPassed([]);setGrades({})}}}><Trash2 size={15}/> Reiniciar</button></div>
- <div className="malla-metrics"><div className="single-progress"><div className="progress-track"><div style={{width:`${pct}%`}}/></div><div className="progress-counts"><span><b>{creditsPassed} / {creditsTotal}</b> créditos</span><span><b>{passed.length} / {courses.length}</b> asignaturas aprobadas</span></div></div><p className="average-line">Promedio ponderado por créditos: <b>{gradeAverage?gradeAverage.toFixed(4):'—'}</b></p></div></section>
+ <div className="malla-metrics"><div className="single-progress"><div className="progress-track"><div style={{width:`${pct}%`}}/></div><div className="progress-counts"><span><b>{creditsPassed} / {creditsTotal}</b> créditos</span><span><b>{passed.length} / {courses.length}</b> asignaturas aprobadas</span></div></div><p className="average-line">Promedio ponderado por créditos: <b>{gradeAverage!==null?gradeAverage.toFixed(4):'—'}</b></p></div></section>
 
 
  <div className="area-legend">{Object.entries(areaColors).map(([area,color])=><span key={area}><i style={{background:color}}/>{area}</span>)}</div>

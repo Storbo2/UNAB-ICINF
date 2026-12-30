@@ -1,12 +1,12 @@
 import {jsPDF} from 'jspdf';
 import {prerequisitesMet} from './mallaRequirements';
+import {weightedGradeAverage} from './grades';
 type PdfCourse={code:string;name:string;semester:number;credits:number;area:string};
 function rgb(hex:string):[number,number,number]{return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)) as [number,number,number]}
 export function exportMallaPdf(courses:PdfCourse[],numbers:Map<string,number>,requirements:Record<string,string[][]>,colors:Record<string,string>,approved:string[],grades:Record<string,string>,name:string){
  const doc=new jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
  const total=courses.reduce((s,c)=>s+c.credits,0),earned=courses.filter(c=>approved.includes(c.code)).reduce((s,c)=>s+c.credits,0);
- const graded=courses.filter(c=>Number(grades[c.code])>=4&&Number(grades[c.code])<=7);
- const average=graded.length?(graded.reduce((s,c)=>s+Number(grades[c.code])*c.credits,0)/graded.reduce((s,c)=>s+c.credits,0)).toFixed(4):'Sin notas';
+ const average=weightedGradeAverage(courses,grades)?.toFixed(4)||'Sin notas';
  doc.setProperties({title:`Avance ${name}`,subject:'Malla curricular y avance personal'});
  doc.setTextColor(32,45,66);doc.setFont('helvetica','bold');doc.setFontSize(14);
  doc.text(`Avance ${name}`,8,10);doc.setFontSize(8);doc.text('Ingeniería en Computación e Informática · UNAB',8,14);
