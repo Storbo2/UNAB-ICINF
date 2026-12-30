@@ -12,7 +12,7 @@ export default function PdfExportDialog({title,onClose,build,buildImage}:{title:
  <h2>{document?'Previsualización de exportación':title}</h2>
  {!document?<form onSubmit={async e=>{e.preventDefault();if(!name.trim())return;setBusy(true);setError('');try{const result=await build(name.trim());if(active.current)setDocument(result)}catch{if(active.current)setError('No se pudo generar el PDF. Inténtalo nuevamente.')}finally{if(active.current)setBusy(false)}}}>
  <label className="grade-input">Nombre y apellido<input autoFocus required maxLength={70} value={name} onChange={e=>setName(e.target.value)} placeholder="Nombre Apellido"/></label>
- <button className="download-pdf" disabled={busy||!name.trim()}>{busy?'Generando…':'Previsualizar PDF'}</button>{error&&<p role="alert">{error}</p>}
+ <button className="download-pdf" disabled={busy||!name.trim()}>{busy?'Generando…':'Previsualizar'}</button>{error&&<p role="alert">{error}</p>}
  </form>:<div className="pdf-preview">
  <p>{document.filename}</p>
  <PdfPreview blob={document.blob}/>
