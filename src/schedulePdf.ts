@@ -14,7 +14,7 @@ export function exportSchedulePdf(items:Activity[],semester:string,colorFor:(act
  const range=scheduleRange(items),clashes=conflicts(items),legendRows=Math.ceil(items.length/2),legendHeight=legendRows*4.5;
  const x=8,y=28,width=281,timeWidth=14,dayWidth=(width-timeWidth)/7,height=Math.max(80,163-legendHeight),scale=height/(range.end-range.start);
  doc.setProperties({title:`Horario ${name} · ${semester}`});doc.setTextColor(30,42,58);doc.setFont('helvetica','bold');doc.setFontSize(15);
- doc.text(`VISTA SEMANAL · Mi horario · ${semester}`,x,11);doc.setFontSize(10);doc.text(name,x,16);
+ doc.text(`Horario semanal ${name} ${semester}`,x,11);
  doc.setFont('helvetica','normal');doc.setFontSize(9);
  doc.text(clashes.length?`${clashes.length} tope(s) de horario · Bordes rojos: actividades en conflicto`:'Planificador de Ingeniería en Computación e Informática',x,20);
  doc.setFillColor(241,243,246);doc.rect(x,y-5,width,5,'F');doc.setDrawColor(165,175,186);doc.setLineWidth(.15);
